@@ -1,0 +1,322 @@
+/* ========== GLOBAL ========== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  margin: 0;
+  padding: 0;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar .brand {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.8rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #333;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  border-bottom: 2px solid #4a2c2a;
+  padding-bottom: 2px;
+}
+
+/* ========== HEADER LOGO ========== */
+header {
+  background: #4a2c2a;
+  text-align: center;
+  padding: 1rem;
+}
+
+header h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 0.4rem 1.5rem;
+  display: inline-block;
+  background-color: #f7c9a5;
+  border-radius: 999px;
+  color: #222;
+}
+
+/* ========== MAIN LAYOUT ========== */
+main {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.menu-section,
+.cart-section {
+  flex: 1;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* ========== MENU GRID ========== */
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ========== MENU CARD ========== */
+.menu-item {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  background: #fff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu-item img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.menu-item h3 {
+  min-height: 48px;
+  margin: 12px 0 6px;
+}
+
+.price {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* ========== MENU ACTIONS ========== */
+.menu-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.add-btn {
+  padding: 6px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a2c2a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* quantity controls on menu */
+.menu-qty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu-qty button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background-color: #4a2c2a;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.menu-qty span {
+  font-size: 18px;
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* ========== CART SUMMARY (MENU PAGE) ========== */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+#checkout-btn {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.7rem;
+  background: #4a2c2a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ========== HOME PAGE ========== */
+.home-main {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.hero {
+  max-width: 600px;
+  text-align: center;
+}
+
+.hero-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  margin-bottom: 0.7rem;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+  border: none;
+  text-decoration: none;
+  background-color: #4a2c2a;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ========== CART PAGE ========== */
+.cart-page {
+  max-width: 600px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.cart-page h2 {
+  margin-bottom: 16px;
+}
+
+.cart-summary {
+  margin-top: 20px;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+
+#final-checkout-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  background-color: #4a2c2a;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* ========== CART PAGE LAYOUT ========== */
+.cart-page {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.12);
+}
+
+.cart-page h2 {
+  margin-bottom: 24px;
+}
+
+/* Two-column layout */
+.cart-layout {
+  display: flex;
+  gap: 40px;
+}
+
+/* Left side */
+.cart-left {
+  flex: 2;
+}
+
+#cart-items {
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Summary */
+.cart-summary {
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+
+.cart-summary p {
+  margin: 6px 0;
+}
+
+/* Right side */
+.cart-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Checkout button */
+#final-checkout-btn {
+  width: 100%;
+  padding: 18px;
+  background-color: #4a2c2a;
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.cart-item-name {
+  max-width: 70%;
+}
+
+.cart-item-price {
+  font-weight: bold;
+}
